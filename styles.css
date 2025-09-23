@@ -1,8 +1,9 @@
 body {
-    background-color: darksalmon;
+    background-color: rgb(255, 175, 225);
 }
 
 /* Personalización de botones */
+/*
 .btn {
     background-color: hotpink;
     font-family: fantasy;
@@ -12,7 +13,7 @@ body {
 }
 
 /* Personalización de la tarjeta */
-.card {
+/*.card {
     background-color: white;     
     border: 3px solid purple;     
     border-radius: 10px;         
@@ -21,13 +22,13 @@ body {
 }
 
 /* Imagen dentro de la tarjeta */
-.card-img-top {
+/*.card-img-top {
     border-bottom: 2px solid purple;
     border-radius: 10px 10px 0 0; 
 }
 
 /* Texto de la tarjeta */
-.card-title {
+/*.card-title {
     color: purple;
     font-family: Georgia, serif;
     font-weight: bold;
@@ -36,4 +37,4 @@ body {
 .card-text {
     color: #333;
     font-family: Arial, sans-serif;
-}
+}*/
